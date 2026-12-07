@@ -1,17 +1,25 @@
 {
-  "window_start_index": 0,
+  "window_start_index": 1,
   "books": {
     "books/Personal-Development/48-laws-of-power": {
       "chapter": 0,
-      "snippet": 25
+      "snippet": 26
     },
     "books/Personal-Development/The-Almanck-of-Naval-Ravikant": {
       "chapter": 0,
-      "snippet": 25
+      "snippet": 26
     },
     "books/Personal-Development/Princple": {
       "chapter": 0,
-      "snippet": 24
+      "snippet": 25
+    },
+    "books/Personal-Development/Emotional-Intelligence": {
+      "chapter": 0,
+      "snippet": 1
+    },
+    "books/Personal-Development/Sapiens-A-brief-History-of-Human-Kind": {
+      "chapter": 0,
+      "snippet": 1
     }
   }
 }
